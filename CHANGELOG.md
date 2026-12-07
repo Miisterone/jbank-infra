@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.1.0](https://github.com/Miisterone/jbank-infra/compare/v1.0.0...v1.1.0) (2026-12-07)
+## [0.1.0](https://github.com/Miisterone/jbank-infra/compare/v1.0.0...v0.1.0) (2026-12-07)
 
 
 ### ✨ Features
@@ -22,7 +22,7 @@
 
 * add release please ([8a289c8](https://github.com/Miisterone/jbank-infra/commit/8a289c827d13923310473898d6c21cfd26590074))
 
-## 1.0.0 (2026-12-07)
+## 0.0.1 (2026-12-07)
 
 
 ### ✨ Features
